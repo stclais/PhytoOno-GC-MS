@@ -1,0 +1,7 @@
+matchms==1.0.0
+matplotlib==3.11.2
+numpy==2.4.6
+openpyxl==3.1.5
+pandas==3.1.1
+rainbow-api==1.5.5
+scipy==1.17.1

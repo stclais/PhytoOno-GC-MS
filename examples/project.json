@@ -1,0 +1,8 @@
+{
+    "project_name": "Example GC-MS Research Project",
+    "raw_directory": "../raw",
+    "library": "../library/MoNA_EI_filtered.msp",
+    "output_directory": "../results/example_run",
+    "metadata": "sample_metadata.json",
+    "mz_range": null
+}

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it as below."
+title: "PhytoOno: An Open-Source Python Pipeline for GC-EI-MS Analysis"
+type: software
+authors:
+  - family-names: Senn
+    given-names: Savanah
+    affiliation: Los Angeles Pierce College
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/stclais/PhytoOno-GC-MS"
+url: "https://github.com/stclais/PhytoOno-GC-MS"
+keywords:
+  - GC-MS
+  - electron ionization
+  - mass spectrometry
+  - natural products
+  - spectral library screening
+  - computational chemistry
+  - undergraduate research
+  - Python

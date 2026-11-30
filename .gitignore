@@ -1,0 +1,46 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Python environments
+.venv/
+venv/
+envs/
+.env
+
+# Instrument data and spectral libraries
+raw/
+*.raw
+*.RAW
+library/
+*.msp
+*.MSP
+
+# Generated analytical results
+results/
+output/
+outputs/
+tests/jan2026_validation/
+tests/nov2026_pipeline/
+
+# Local research configurations
+config/spirulina_jan2026_metadata.json
+config/nov2026_metadata.json
+config/nov2026_project.json
+
+# Development transcripts
+PhytoOno_reporting_scripts.txt
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Local library validation
+/tests/library_validation/
+
+/tests/library_validation/

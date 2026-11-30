@@ -1,0 +1,8 @@
+{
+    "sample_preparations": {
+        "sample_01": "Ethanol extract",
+        "sample_02": "Pentane extract"
+    },
+    "derivatization": "Not specified",
+    "provenance": "Describe sample origin, preparation and instrument acquisition here."
+}
