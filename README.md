@@ -1,3 +1,8 @@
+
+<p align="center">
+  <img src="phytoono.png" alt="PhytoOno - Decoding Plants Through Chemistry" width="650">
+</p>
+
 # PhytoOno
 
 ### An Open-Source Python Pipeline for GC–EI–MS Analysis
